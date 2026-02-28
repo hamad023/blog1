@@ -1,0 +1,32 @@
+# Robots.txt for SmartAIToolsHub
+# https://smartaitoolshub.com/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://smartaitoolshub.com/sitemap.xml
+
+# Crawl-delay (optional)
+Crawl-delay: 1
+
+# Disallow admin/private areas (if any)
+Disallow: /admin/
+Disallow: /cgi-bin/
+Disallow: /private/
+
+# Block search engines from indexing duplicate content
+Noindex: /?utm_*
+Noindex: /*?utm_*
+
+# Allow Googlebot
+User-agent: Googlebot
+Allow: /
+
+# Allow Googlebot-Image
+User-agent: Googlebot-Image
+Allow: /images/
+
+# Allow Bingbot
+User-agent: Bingbot
+Allow: /
